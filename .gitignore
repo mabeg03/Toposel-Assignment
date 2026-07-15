@@ -22,3 +22,8 @@ dist/
 wordpress/wp-admin/
 wordpress/wp-includes/
 wordpress/wp-content/uploads/
+
+*.xlsx
+codolio_upload.csv
+bolly-theme.zip
+bolly-3d-elementor.zip
