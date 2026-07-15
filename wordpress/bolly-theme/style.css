@@ -1,0 +1,13 @@
+/*
+Theme Name: Bolly Landing
+Theme URI: https://github.com/
+Description: Minimal WordPress theme for the bolly Elementor landing page. Use with Elementor + Bolly 3D plugin.
+Author: Frontend Assignment
+Version: 1.0.0
+Requires at least: 6.0
+Text Domain: bolly-landing
+*/
+
+body {
+  margin: 0;
+}

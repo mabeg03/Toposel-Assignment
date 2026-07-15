@@ -1,0 +1,24 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# Secrets / local
+.env
+.env.*
+
+# Temp extracted reference assets (kept under bolly-landing/assets when needed)
+ref-page*.png
+bottle-ref.png
+
+# Dependencies / build
+node_modules/
+.cache/
+dist/
+
+# WordPress runtime (if someone unpacks WP here)
+wordpress/wp-admin/
+wordpress/wp-includes/
+wordpress/wp-content/uploads/
